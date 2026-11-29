@@ -29,3 +29,6 @@ const rw = generate(d.items, { minChaos: 50, cats: new Set(['d', 'u']), kind: 'r
 console.log('rewards X=50: rows', rw.rows.length, 'pages', rw.pages.length); console.log(rw.pages[0].regex)
 const rr = new RegExp(rw.pages.map((p) => p.regex).join('|'), 'i')
 console.log('headhunter reward', rr.test('Reward: Headhunter'), '| Doubles line', rr.test('Reward: Doubles sacrificed Currency'))
+const gen = generate(d.items, { minChaos: 10, cats: new Set(['d', 'u']), kind: 'reward' })
+const all2 = generate(d.items, { minChaos: 10, cats: new Set(['d', 'u']), kind: 'reward', genericRewards: false })
+console.log('generic rewards >=10c:', gen.rows.length, 'vs unfiltered:', all2.rows.length, '| Disfavour in generic:', gen.rows.some((r) => r.name === "Atziri's Disfavour"))

@@ -64,14 +64,14 @@ function build(rows, prefix = 'ce: .*') {
 export function generate(items, opts) {
   const kind = opts.kind ?? 'sacrifice' // 'sacrifice' (doubling) or 'reward' (reward item itself)
   const prefix = kind === 'reward' ? 'ard: .*' : 'ce: .*'
-  const { minChaos, mode = 'profit', cats, maxCount = 20, maxPages = 30, maxUnit = Infinity } = opts
+  const { minChaos, mode = 'profit', cats, maxCount = 20, maxPages = 30, maxUnit = Infinity, genericRewards = true } = opts
   const mult = mode === 'return' ? 2 : 1
   const pool = items.filter((r) => cats.has(r[2]) && r[1] <= maxUnit)
   const idx = buildSubIndex([...pool.map((r) => r[0]), ...BOILERPLATE])
   const rows = []
   let beyond = 0
-  for (const [name, chaos, cat] of pool) {
-    if (kind === 'reward' && chaos < minChaos) continue
+  for (const [name, chaos, cat, restricted] of pool) {
+    if (kind === 'reward' && (chaos < minChaos || (genericRewards && restricted))) continue
     const k = kind === 'reward' ? 1 : Math.max(1, Math.ceil(minChaos / (chaos * mult) - 1e-9))
     if (k > maxCount) {
       beyond++

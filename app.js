@@ -25,6 +25,7 @@ function minChaos() {
 function render() {
   const d = state.data
   if (!d) return
+  document.querySelectorAll('.rewonly').forEach((e) => (e.style.display = state.kind === 'reward' ? '' : 'none'))
   document.querySelectorAll('.saconly').forEach((e) => (e.style.display = state.kind === 'sacrifice' ? '' : 'none'))
   $('#kindhint').textContent = HINT[state.kind]
   const cats = new Set([...document.querySelectorAll('.cat:checked')].map((e) => e.value))
@@ -36,6 +37,7 @@ function render() {
     cats,
     mode: $('#mode').value,
     maxCount: +$('#maxcount').value || 20,
+    genericRewards: $('#generic').checked,
     maxUnit: state.kind === 'sacrifice' ? +$('#maxunit').value || Infinity : Infinity,
   })
   state.res = res
@@ -113,6 +115,6 @@ document.querySelectorAll('.tab').forEach((t) => (t.onclick = () => {
   state.kind = t.dataset.kind
   render()
 }))
-for (const sel of ['#min', '#maxcount', '#maxunit', '#mode', '#seenonly', '.cat', 'input[name=unit]']) document.querySelectorAll(sel).forEach((e) => e.addEventListener('input', render))
+for (const sel of ['#min', '#maxcount', '#maxunit', '#mode', '#seenonly', '#generic', '.cat', 'input[name=unit]']) document.querySelectorAll(sel).forEach((e) => e.addEventListener('input', render))
 $('#paste').addEventListener('input', check)
 load()

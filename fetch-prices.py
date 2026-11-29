@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build prices.json from poe.ninja (PoE1). Usage: fetch-prices.py [league]"""
-import json, sys, time, urllib.parse, urllib.request
+import html, json, sys, time, urllib.parse, urllib.request
 
 league = sys.argv[1] if len(sys.argv) > 1 else "Covens"
 url = "https://poe.ninja/poe1/api/economy/current/dense/overviews?league=%s&language=en" % urllib.parse.quote(league)
@@ -15,6 +15,36 @@ CAT = {
     "Fossil": "o", "Resonator": "o", "Scarab": "o", "Oil": "o", "DeliriumOrb": "o",
     "Incubator": "o", "Vial": "o", "Invitation": "o", "Tattoo": "o", "Omen": "o",
 }
+UA = {"User-Agent": "poe-ulti-pricer/0.1 (github.com/shatteredeagle/poe-ulti-pricer)"}
+
+
+def restricted_names():
+    """Items that cannot drop as generic loot (boss / area / monster specific, or drops disabled).
+    Ultimatum REWARDS only roll generic drop-pool items; sacrifices are not limited this way
+    (observed: restricted cards such as Eldritch Perfection are asked for as sacrifices)."""
+    names, offset = set(), 0
+    where = "is_drop_restricted=1 OR drop_enabled=0"
+    while True:
+        q = urllib.parse.urlencode({"action": "cargoquery", "format": "json", "tables": "items", "fields": "name",
+                                    "where": where, "limit": 500, "offset": offset})
+        resp = json.load(urllib.request.urlopen(urllib.request.Request("https://www.poewiki.net/w/api.php?" + q, headers=UA), timeout=60))
+        if "error" in resp:
+            raise RuntimeError(resp["error"].get("info", "wiki error"))
+        rows = resp["cargoquery"]
+        for r in rows:
+            names.add(html.unescape(r["title"]["name"]).lower())
+        if len(rows) < 500:
+            return names
+        offset += 500
+        time.sleep(1)
+
+
+try:
+    RESTRICTED = restricted_names()
+except Exception as e:  # wiki down: keep going unfiltered rather than fail the price refresh
+    print("restricted-drop lookup failed:", e, file=sys.stderr)
+    RESTRICTED = set()
+
 best = {}  # lowercase name -> (chaos, name, cat); keep the cheapest listing (baseline variant)
 divine = 0.0
 for ov in d.get("currencyOverviews", []) + d.get("itemOverviews", []):
@@ -30,9 +60,9 @@ for ov in d.get("currencyOverviews", []) + d.get("itemOverviews", []):
             divine = chaos
         k = name.lower()
         if k not in best or chaos < best[k][0]:
-            best[k] = (chaos, name, cat)
-best.setdefault("chaos orb", (1.0, "Chaos Orb", "c"))
-items = sorted(([n, round(c, 3), cat] for c, n, cat in best.values()), key=lambda r: -r[1])
+            best[k] = (chaos, name, cat, 1 if k in RESTRICTED else 0)
+best.setdefault("chaos orb", (1.0, "Chaos Orb", "c", 0))
+items = sorted(([n, round(c, 3), cat, r] for c, n, cat, r in best.values()), key=lambda r: -r[1])
 out = {"league": league, "updated": int(time.time()), "divine": divine, "items": items}
 json.dump(out, open("prices.json", "w"), separators=(",", ":"))
-print("league", league, "divine", divine, "items", len(items))
+print("league", league, "divine", divine, "items", len(items), "flagged drop-restricted:", sum(r[3] for r in items))
