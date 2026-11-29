@@ -1,0 +1,2 @@
+# Items that cannot roll as Ultimatum rewards but the wiki does not flag as drop-restricted.
+# One name per line, case-insensitive. Lines starting with # are ignored.

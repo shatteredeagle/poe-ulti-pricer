@@ -45,6 +45,16 @@ except Exception as e:  # wiki down: keep going unfiltered rather than fail the 
     print("restricted-drop lookup failed:", e, file=sys.stderr)
     RESTRICTED = set()
 
+try:
+    EXTRA = {ln.strip().lower() for ln in open("exclude-extra.txt", encoding="utf8") if ln.strip() and not ln.startswith("#")}
+except FileNotFoundError:
+    EXTRA = set()
+
+
+def is_restricted(k):
+    return k in RESTRICTED or k in EXTRA or k.startswith("replica ")  # replicas are Grand Heist only
+
+
 best = {}  # lowercase name -> (chaos, name, cat); keep the cheapest listing (baseline variant)
 divine = 0.0
 for ov in d.get("currencyOverviews", []) + d.get("itemOverviews", []):
@@ -60,7 +70,7 @@ for ov in d.get("currencyOverviews", []) + d.get("itemOverviews", []):
             divine = chaos
         k = name.lower()
         if k not in best or chaos < best[k][0]:
-            best[k] = (chaos, name, cat, 1 if k in RESTRICTED else 0)
+            best[k] = (chaos, name, cat, 1 if is_restricted(k) else 0)
 best.setdefault("chaos orb", (1.0, "Chaos Orb", "c", 0))
 items = sorted(([n, round(c, 3), cat, r] for c, n, cat, r in best.values()), key=lambda r: -r[1])
 out = {"league": league, "updated": int(time.time()), "divine": divine, "items": items}
