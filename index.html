@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ultimatum Regex</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <h1>Inscribed Ultimatum regex</h1>
+  <p class="sub">Paste into the stash tab search to highlight Ultimatums worth more than your number. <span id="meta"></span></p>
+
+  <section class="card">
+    <div class="row">
+      <label>Worth more than
+        <input id="min" type="number" min="0" step="any" value="10">
+      </label>
+      <label class="seg"><input type="radio" name="unit" value="c" checked><span>chaos</span></label>
+      <label class="seg"><input type="radio" name="unit" value="d"><span>divine</span></label>
+    </div>
+
+    <div class="tabs" role="tablist">
+      <button class="tab on" data-kind="reward">Rewards (unique / card)</button>
+      <button class="tab" data-kind="sacrifice">Doubling (sacrifice x count)</button>
+    </div>
+    <p class="hint" id="kindhint"></p>
+
+    <details class="opts">
+      <summary>Options</summary>
+      <div class="optgrid">
+        <fieldset><legend>Include</legend>
+          <label><input type="checkbox" class="cat" value="c" checked> Currency</label>
+          <label><input type="checkbox" class="cat" value="d" checked> Div cards</label>
+          <label><input type="checkbox" class="cat" value="u" checked> Uniques</label>
+          <label><input type="checkbox" class="cat" value="f"> Fragments</label>
+          <label><input type="checkbox" class="cat" value="e"> Essences</label>
+          <label><input type="checkbox" class="cat" value="o"> Other</label>
+        </fieldset>
+        <label class="saconly">Max sacrifice count
+          <input id="maxcount" type="number" min="2" max="99" value="20">
+        </label>
+        <label class="saconly">Ignore sacrifices pricier than (chaos each)
+          <input id="maxunit" type="number" min="0" step="any" value="20">
+        </label>
+        <label class="saconly">Value is
+          <select id="mode"><option value="profit">profit (what doubling adds)</option><option value="return">total returned (2x)</option></select>
+        </label>
+        <label class="wide"><input type="checkbox" id="seenonly"> Only names I have pasted below (smaller regex)</label>
+      </div>
+    </details>
+  </section>
+
+  <section id="out"></section>
+
+  <section class="card">
+    <h2>Check an Ultimatum</h2>
+    <p class="hint">Paste item text (Ctrl+C in game) to see its value and which regex page catches it. Names you check here are remembered for "only names I have pasted".</p>
+    <textarea id="paste" rows="5" placeholder="Item Class: Misc Map Items&#10;Rarity: Currency&#10;Inscribed Ultimatum ..."></textarea>
+    <div id="check"></div>
+  </section>
+
+  <footer>Prices: poe.ninja (PoE1). Regex is untested in game; the stash search limit is 250 characters, so long lists are split into pages. <span id="stamp"></span></footer>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
