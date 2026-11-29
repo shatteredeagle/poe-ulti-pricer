@@ -5,7 +5,7 @@ const $ = (s) => document.querySelector(s)
 const state = { kind: 'reward', data: null, seen: new Set(JSON.parse(localStorage.getItem('seen') ?? '[]')) }
 const HINT = {
   reward: 'Matches Ultimatums whose reward is a unique or divination card worth more than your number. Ignores what you sacrificed.',
-  sacrifice: 'For "Doubles sacrificed ..." Ultimatums: the sacrifice (price x count) is what doubling adds. Matches those where that beats your number.',
+  sacrifice: 'For "Doubles sacrificed ..." Ultimatums (currency and divination cards only): the sacrifice (price x count) is what doubling adds. Matches those where that beats your number.',
 }
 const fmt = (n) => (n >= 100 ? Math.round(n) : n.toFixed(1))
 
@@ -28,7 +28,9 @@ function render() {
   document.querySelectorAll('.rewonly').forEach((e) => (e.style.display = state.kind === 'reward' ? '' : 'none'))
   document.querySelectorAll('.saconly').forEach((e) => (e.style.display = state.kind === 'sacrifice' ? '' : 'none'))
   $('#kindhint').textContent = HINT[state.kind]
-  const cats = new Set([...document.querySelectorAll('.cat:checked')].map((e) => e.value))
+  let cats = new Set([...document.querySelectorAll('.cat:checked')].map((e) => e.value))
+  // Doubling only ever applies to currency and divination cards, never uniques.
+  if (state.kind === 'sacrifice') cats = new Set([...cats].filter((c) => c === 'c' || c === 'd'))
   let items = d.items
   if ($('#seenonly').checked) items = items.filter((r) => state.seen.has(r[0].toLowerCase()))
   const res = generate(items, {
