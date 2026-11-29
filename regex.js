@@ -56,30 +56,40 @@ function build(rows, prefix = 'ce: .*') {
 }
 
 /**
- * items: [[name, chaos, cat]], opts: { minChaos, mode: 'profit'|'return', cats: Set, maxCount, maxPages }
- * mode 'profit': value = unit price x count (what doubling adds). 'return': 2x that.
- * Substrings are made unique against the FULL pool so splitting into pages never makes one ambiguous.
- * Returns { rows (all that qualify, best first), pages: [{ rows, regex }], skipped }.
+ * items rows: [name, chaos, cat, restricted, stackSize, inUniquePool]
+ * kind 'reward'   : unique rewards worth >= minChaos. poolOnly (default) = only uniques in the datamined
+ *                   Inscribed Ultimatum pool; otherwise any unique the wiki does not flag drop-restricted.
+ * kind 'sacrifice': "Doubles sacrificed ..." Ultimatums, currency and divination cards only.
+ *                   Cards: sacrifice a half stack (stack/2), fixed per card, so the regex needs names only.
+ *                   Currency: any count up to a full stack, so the regex also matches the count.
+ * Substrings are made unique against the FULL candidate pool so splitting into pages never makes one ambiguous.
  */
 export function generate(items, opts) {
-  const kind = opts.kind ?? 'sacrifice' // 'sacrifice' (doubling) or 'reward' (reward item itself)
-  const prefix = kind === 'reward' ? 'ard: .*' : 'ce: .*'
-  const { minChaos, mode = 'profit', cats, maxCount = 20, maxPages = 30, maxUnit = Infinity, genericRewards = true } = opts
+  const { minChaos, mode = 'profit', kind = 'reward', maxPages = 30, poolOnly = true, seen = null } = opts
   const mult = mode === 'return' ? 2 : 1
-  const pool = items.filter((r) => cats.has(r[2]) && r[1] <= maxUnit)
+  const prefix = kind === 'reward' ? 'ard: .*' : 'ce: .*'
+  const pool = items.filter((r) => (kind === 'reward' ? r[2] === 'u' : r[2] === 'c' || r[2] === 'd') && (!seen || seen.has(r[0].toLowerCase())))
   const idx = buildSubIndex([...pool.map((r) => r[0]), ...BOILERPLATE])
   const rows = []
-  let beyond = 0
-  for (const [name, chaos, cat, restricted] of pool) {
-    if (kind === 'reward' && (chaos < minChaos || (genericRewards && restricted))) continue
-    const k = kind === 'reward' ? 1 : Math.max(1, Math.ceil(minChaos / (chaos * mult) - 1e-9))
-    if (k > maxCount) {
-      beyond++
+  for (const [name, chaos, cat, restricted, stack, inPool] of pool) {
+    if (kind === 'reward') {
+      if (chaos < minChaos) continue
+      if (poolOnly ? !inPool : restricted) continue
+      rows.push({ name, chaos, cat, k: 1, sub: shortestUnique(name, idx) })
       continue
     }
-    rows.push({ name, chaos, cat, k, sub: shortestUnique(name, idx) })
+    if (cat === 'd') {
+      const half = Math.floor((stack || 0) / 2)
+      if (half < 1 || chaos * half * mult < minChaos) continue
+      rows.push({ name, chaos, cat, k: 1, count: half, sub: shortestUnique(name, idx) })
+    } else {
+      const max = stack || 20
+      const k = Math.max(1, Math.ceil(minChaos / (chaos * mult) - 1e-9))
+      if (k > max || k > 99) continue
+      rows.push({ name, chaos, cat, k, sub: shortestUnique(name, idx) })
+    }
   }
-  rows.sort((a, b) => (kind === 'reward' ? b.chaos - a.chaos : a.k - b.k || b.chaos - a.chaos))
+  rows.sort((a, b) => (kind === 'reward' ? b.chaos - a.chaos : a.k - b.k || b.chaos * (b.count ?? 1) - a.chaos * (a.count ?? 1)))
   const pages = []
   let cur = []
   for (const r of rows) {
@@ -96,10 +106,5 @@ export function generate(items, opts) {
   }
   if (cur.length) pages.push(cur)
   const covered = pages.reduce((n, p) => n + p.length, 0)
-  return {
-    rows,
-    pages: pages.map((p) => ({ rows: p, regex: build(p, prefix) })),
-    uncovered: rows.length - covered,
-    beyond,
-  }
+  return { rows, pages: pages.map((p) => ({ rows: p, regex: build(p, prefix) })), uncovered: rows.length - covered }
 }

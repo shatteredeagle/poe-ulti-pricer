@@ -1,0 +1,1905 @@
+{
+"source": "poedb.tw/us/Inscribed_Ultimatum: datamined unique tier list from Inscribed Ultimatum market data (3.14). Tiers T0..T4 and Jewel-T0..T2; req = can be used as a sacrifice requirement.",
+"uniques": {
+"Headhunter": {
+"tier": "T0",
+"req": false
+},
+"Reefbane": {
+"tier": "T0",
+"req": false
+},
+"Abberath's Hooves": {
+"tier": "T1",
+"req": true
+},
+"Arakaali's Fang": {
+"tier": "T1",
+"req": true
+},
+"Garukhan's Flight": {
+"tier": "T1",
+"req": true
+},
+"Gruthkul's Pelt": {
+"tier": "T1",
+"req": true
+},
+"Kitava's Feast": {
+"tier": "T1",
+"req": true
+},
+"Light of Lunaris": {
+"tier": "T1",
+"req": true
+},
+"Martyr of Innocence": {
+"tier": "T1",
+"req": true
+},
+"Ryslatha's Coil": {
+"tier": "T1",
+"req": true
+},
+"Shade of Solaris": {
+"tier": "T1",
+"req": true
+},
+"Sin's Rebirth": {
+"tier": "T1",
+"req": true
+},
+"The Brine Crown": {
+"tier": "T1",
+"req": true
+},
+"Tidebreaker": {
+"tier": "T1",
+"req": true
+},
+"Tukohama's Fortress": {
+"tier": "T1",
+"req": true
+},
+"Asenath's Gentle Touch": {
+"tier": "T1-no-req",
+"req": false
+},
+"Badge of the Brotherhood": {
+"tier": "T1-no-req",
+"req": false
+},
+"Berek's Respite": {
+"tier": "T1-no-req",
+"req": false
+},
+"Blunderbore": {
+"tier": "T1-no-req",
+"req": false
+},
+"Divinarius": {
+"tier": "T1-no-req",
+"req": false
+},
+"Doryani's Prototype": {
+"tier": "T1-no-req",
+"req": false
+},
+"Eyes of the Greatwolf": {
+"tier": "T1-no-req",
+"req": false
+},
+"Machina Mitts": {
+"tier": "T1-no-req",
+"req": false
+},
+"Maligaro's Virtuosity": {
+"tier": "T1-no-req",
+"req": false
+},
+"Maloney's Mechanism": {
+"tier": "T1-no-req",
+"req": false
+},
+"Marohi Erqi": {
+"tier": "T1-no-req",
+"req": false
+},
+"Null and Void": {
+"tier": "T1-no-req",
+"req": false
+},
+"Perfidy": {
+"tier": "T1-no-req",
+"req": false
+},
+"Pledge of Hands": {
+"tier": "T1-no-req",
+"req": false
+},
+"Rigwald's Quills": {
+"tier": "T1-no-req",
+"req": false
+},
+"Shavronne's Revelation": {
+"tier": "T1-no-req",
+"req": false
+},
+"The Grey Spire": {
+"tier": "T1-no-req",
+"req": false
+},
+"The Harvest": {
+"tier": "T1-no-req",
+"req": false
+},
+"Valako's Sign": {
+"tier": "T1-no-req",
+"req": false
+},
+"Voll's Devotion": {
+"tier": "T1-no-req",
+"req": false
+},
+"Ylfeban's Trickery": {
+"tier": "T1-no-req",
+"req": false
+},
+"Aegis Aurora": {
+"tier": "T2",
+"req": true
+},
+"Astramentis": {
+"tier": "T2",
+"req": true
+},
+"Atziri's Foible": {
+"tier": "T2",
+"req": true
+},
+"Auxium": {
+"tier": "T2",
+"req": true
+},
+"Bisco's Collar": {
+"tier": "T2",
+"req": true
+},
+"Bisco's Leash": {
+"tier": "T2",
+"req": true
+},
+"Call of the Brotherhood": {
+"tier": "T2",
+"req": true
+},
+"Cloak of Defiance": {
+"tier": "T2",
+"req": true
+},
+"Cospri's Malice": {
+"tier": "T2",
+"req": true
+},
+"Daresso's Defiance": {
+"tier": "T2",
+"req": true
+},
+"Doedre's Skin": {
+"tier": "T2",
+"req": true
+},
+"Doomsower": {
+"tier": "T2",
+"req": true
+},
+"Doryani's Fist": {
+"tier": "T2",
+"req": true
+},
+"Eye of Innocence": {
+"tier": "T2",
+"req": true
+},
+"Goldwyrm": {
+"tier": "T2",
+"req": true
+},
+"Grelwood Shank": {
+"tier": "T2",
+"req": true
+},
+"Hegemony's Era": {
+"tier": "T2",
+"req": true
+},
+"Hyrri's Ire": {
+"tier": "T2",
+"req": true
+},
+"Inpulsa's Broken Heart": {
+"tier": "T2",
+"req": true
+},
+"Jack, the Axe": {
+"tier": "T2",
+"req": true
+},
+"Kaom's Heart": {
+"tier": "T2",
+"req": true
+},
+"Lycosidae": {
+"tier": "T2",
+"req": true
+},
+"Memory Vault": {
+"tier": "T2",
+"req": true
+},
+"Mjölner": {
+"tier": "T2",
+"req": true
+},
+"Prism Guardian": {
+"tier": "T2",
+"req": true
+},
+"Shavronne's Wrappings": {
+"tier": "T2",
+"req": true
+},
+"Skyforth": {
+"tier": "T2",
+"req": true
+},
+"Song of the Sirens": {
+"tier": "T2",
+"req": true
+},
+"Soul Taker": {
+"tier": "T2",
+"req": true
+},
+"Taste of Hate": {
+"tier": "T2",
+"req": true
+},
+"The Brass Dome": {
+"tier": "T2",
+"req": true
+},
+"The Ivory Tower": {
+"tier": "T2",
+"req": true
+},
+"The Poet's Pen": {
+"tier": "T2",
+"req": true
+},
+"Ventor's Gamble": {
+"tier": "T2",
+"req": true
+},
+"Void Battery": {
+"tier": "T2",
+"req": true
+},
+"Voltaxic Rift": {
+"tier": "T2",
+"req": true
+},
+"Windripper": {
+"tier": "T2",
+"req": true
+},
+"Yoke of Suffering": {
+"tier": "T2",
+"req": true
+},
+"Algor Mortis": {
+"tier": "T2-no-req",
+"req": false
+},
+"Assailum": {
+"tier": "T2-no-req",
+"req": false
+},
+"Corpsewalker": {
+"tier": "T2-no-req",
+"req": false
+},
+"Darkscorn": {
+"tier": "T2-no-req",
+"req": false
+},
+"Demon Stitcher": {
+"tier": "T2-no-req",
+"req": false
+},
+"Faminebind": {
+"tier": "T2-no-req",
+"req": false
+},
+"Feastbind": {
+"tier": "T2-no-req",
+"req": false
+},
+"Hyrri's Truth": {
+"tier": "T2-no-req",
+"req": false
+},
+"Icefang Orbit": {
+"tier": "T2-no-req",
+"req": false
+},
+"March of the Legion": {
+"tier": "T2-no-req",
+"req": false
+},
+"Maw of Conquest": {
+"tier": "T2-no-req",
+"req": false
+},
+"Natural Hierarchy": {
+"tier": "T2-no-req",
+"req": false
+},
+"Pyroshock Clasp": {
+"tier": "T2-no-req",
+"req": false
+},
+"Rathpith Globe": {
+"tier": "T2-no-req",
+"req": false
+},
+"Rebuke of the Vaal": {
+"tier": "T2-no-req",
+"req": false
+},
+"Rigwald's Command": {
+"tier": "T2-no-req",
+"req": false
+},
+"Rigwald's Curse": {
+"tier": "T2-no-req",
+"req": false
+},
+"Rigwald's Savagery": {
+"tier": "T2-no-req",
+"req": false
+},
+"Sign of the Sin Eater": {
+"tier": "T2-no-req",
+"req": false
+},
+"Soulwrest": {
+"tier": "T2-no-req",
+"req": false
+},
+"Storm Secret": {
+"tier": "T2-no-req",
+"req": false
+},
+"Tavukai": {
+"tier": "T2-no-req",
+"req": false
+},
+"The Ephemeral Bond": {
+"tier": "T2-no-req",
+"req": false
+},
+"The Ghastly Theatre": {
+"tier": "T2-no-req",
+"req": false
+},
+"The Primordial Chain": {
+"tier": "T2-no-req",
+"req": false
+},
+"Venopuncture": {
+"tier": "T2-no-req",
+"req": false
+},
+"Willclash": {
+"tier": "T2-no-req",
+"req": false
+},
+"Abyssus": {
+"tier": "T3",
+"req": true
+},
+"Agnerod East": {
+"tier": "T3",
+"req": true
+},
+"Agnerod North": {
+"tier": "T3",
+"req": true
+},
+"Agnerod South": {
+"tier": "T3",
+"req": true
+},
+"Agnerod West": {
+"tier": "T3",
+"req": true
+},
+"Ahn's Might": {
+"tier": "T3",
+"req": true
+},
+"Allelopathy": {
+"tier": "T3",
+"req": true
+},
+"Allure": {
+"tier": "T3",
+"req": true
+},
+"Alpha's Howl": {
+"tier": "T3",
+"req": true
+},
+"Ancient Skull": {
+"tier": "T3",
+"req": true
+},
+"Andvarius": {
+"tier": "T3",
+"req": true
+},
+"Apep's Rage": {
+"tier": "T3",
+"req": true
+},
+"Augyre": {
+"tier": "T3",
+"req": true
+},
+"Aurseize": {
+"tier": "T3",
+"req": true
+},
+"Balefire": {
+"tier": "T3",
+"req": true
+},
+"Belly of the Beast": {
+"tier": "T3",
+"req": true
+},
+"Beltimber Blade": {
+"tier": "T3",
+"req": true
+},
+"Bino's Kitchen Knife": {
+"tier": "T3",
+"req": true
+},
+"Black Sun Crest": {
+"tier": "T3",
+"req": true
+},
+"Bloodbond": {
+"tier": "T3",
+"req": true
+},
+"Bloodseeker": {
+"tier": "T3",
+"req": true
+},
+"Brain Rattler": {
+"tier": "T3",
+"req": true
+},
+"Brightbeak": {
+"tier": "T3",
+"req": true
+},
+"Carcass Jack": {
+"tier": "T3",
+"req": true
+},
+"Carnage Heart": {
+"tier": "T3",
+"req": true
+},
+"Chains of Command": {
+"tier": "T3",
+"req": true
+},
+"Cherrubim's Maleficence": {
+"tier": "T3",
+"req": true
+},
+"Chin Sol": {
+"tier": "T3",
+"req": true
+},
+"Chitus' Apex": {
+"tier": "T3",
+"req": true
+},
+"Cold Iron Point": {
+"tier": "T3",
+"req": true
+},
+"Coralito's Signature": {
+"tier": "T3",
+"req": true
+},
+"Cospri's Will": {
+"tier": "T3",
+"req": true
+},
+"Crown of Eyes": {
+"tier": "T3",
+"req": true
+},
+"Death's Hand": {
+"tier": "T3",
+"req": true
+},
+"Death's Oath": {
+"tier": "T3",
+"req": true
+},
+"Devoto's Devotion": {
+"tier": "T3",
+"req": true
+},
+"Divination Distillate": {
+"tier": "T3",
+"req": true
+},
+"Doedre's Damning": {
+"tier": "T3",
+"req": true
+},
+"Doon Cuebiyari": {
+"tier": "T3",
+"req": true
+},
+"Dream Fragments": {
+"tier": "T3",
+"req": true
+},
+"Dreamfeather": {
+"tier": "T3",
+"req": true
+},
+"Drillneck": {
+"tier": "T3",
+"req": true
+},
+"Dyadian Dawn": {
+"tier": "T3",
+"req": true
+},
+"Emberwake": {
+"tier": "T3",
+"req": true
+},
+"Empire's Grasp": {
+"tier": "T3",
+"req": true
+},
+"Essence Worm": {
+"tier": "T3",
+"req": true
+},
+"Essentia Sanguis": {
+"tier": "T3",
+"req": true
+},
+"Eye of Chayula": {
+"tier": "T3",
+"req": true
+},
+"Fleshcrafter": {
+"tier": "T3",
+"req": true
+},
+"Fractal Thoughts": {
+"tier": "T3",
+"req": true
+},
+"Geofri's Sanctuary": {
+"tier": "T3",
+"req": true
+},
+"Gloomfang": {
+"tier": "T3",
+"req": true
+},
+"Gluttony": {
+"tier": "T3",
+"req": true
+},
+"Great Old One's Tentacles": {
+"tier": "T3",
+"req": true
+},
+"Great Old One's Ward": {
+"tier": "T3",
+"req": true
+},
+"Greed's Embrace": {
+"tier": "T3",
+"req": true
+},
+"Haemophilia": {
+"tier": "T3",
+"req": true
+},
+"Heretic's Veil": {
+"tier": "T3",
+"req": true
+},
+"Hezmana's Bloodlust": {
+"tier": "T3",
+"req": true
+},
+"Hiltless": {
+"tier": "T3",
+"req": true
+},
+"Hyaon's Fury": {
+"tier": "T3",
+"req": true
+},
+"Ichimonji": {
+"tier": "T3",
+"req": true
+},
+"Incandescent Heart": {
+"tier": "T3",
+"req": true
+},
+"Iron Heart": {
+"tier": "T3",
+"req": true
+},
+"Kaom's Roots": {
+"tier": "T3",
+"req": true
+},
+"Kiara's Determination": {
+"tier": "T3",
+"req": true
+},
+"Kitava's Thirst": {
+"tier": "T3",
+"req": true
+},
+"Kongor's Undying Rage": {
+"tier": "T3",
+"req": true
+},
+"Le Heup of All": {
+"tier": "T3",
+"req": true
+},
+"Leash of Oblation": {
+"tier": "T3",
+"req": true
+},
+"Leper's Alms": {
+"tier": "T3",
+"req": true
+},
+"Lightning Coil": {
+"tier": "T3",
+"req": true
+},
+"Lioneye's Glare": {
+"tier": "T3",
+"req": true
+},
+"Lioneye's Remorse": {
+"tier": "T3",
+"req": true
+},
+"Lioneye's Vision": {
+"tier": "T3",
+"req": true
+},
+"Lion's Roar": {
+"tier": "T3",
+"req": true
+},
+"Malachai's Loop": {
+"tier": "T3",
+"req": true
+},
+"Malachai's Mark": {
+"tier": "T3",
+"req": true
+},
+"Maligaro's Cruelty": {
+"tier": "T3",
+"req": true
+},
+"Maligaro's Restraint": {
+"tier": "T3",
+"req": true
+},
+"Maloney's Nightfall": {
+"tier": "T3",
+"req": true
+},
+"Manastorm": {
+"tier": "T3",
+"req": true
+},
+"Marylene's Fallacy": {
+"tier": "T3",
+"req": true
+},
+"Midnight Bargain": {
+"tier": "T3",
+"req": true
+},
+"Mindspiral": {
+"tier": "T3",
+"req": true
+},
+"Ming's Heart": {
+"tier": "T3",
+"req": true
+},
+"Mistwall": {
+"tier": "T3",
+"req": true
+},
+"Moonbender's Wing": {
+"tier": "T3",
+"req": true
+},
+"Ngamahu's Flame": {
+"tier": "T3",
+"req": true
+},
+"Null's Inclination": {
+"tier": "T3",
+"req": true
+},
+"Oskarm": {
+"tier": "T3",
+"req": true
+},
+"Perandus Signet": {
+"tier": "T3",
+"req": true
+},
+"Perquil's Toe": {
+"tier": "T3",
+"req": true
+},
+"Perseverance": {
+"tier": "T3",
+"req": true
+},
+"Piscator's Vigil": {
+"tier": "T3",
+"req": true
+},
+"Profane Proxy": {
+"tier": "T3",
+"req": true
+},
+"Pyre": {
+"tier": "T3",
+"req": true
+},
+"Queen of the Forest": {
+"tier": "T3",
+"req": true
+},
+"Rainbowstride": {
+"tier": "T3",
+"req": true
+},
+"Rashkaldor's Patience": {
+"tier": "T3",
+"req": true
+},
+"Rat's Nest": {
+"tier": "T3",
+"req": true
+},
+"Razor of the Seventh Sun": {
+"tier": "T3",
+"req": true
+},
+"Rearguard": {
+"tier": "T3",
+"req": true
+},
+"Repentance": {
+"tier": "T3",
+"req": true
+},
+"Rive": {
+"tier": "T3",
+"req": true
+},
+"Romira's Banquet": {
+"tier": "T3",
+"req": true
+},
+"Rumi's Concoction": {
+"tier": "T3",
+"req": true
+},
+"Saemus' Gift": {
+"tier": "T3",
+"req": true
+},
+"Saffell's Frame": {
+"tier": "T3",
+"req": true
+},
+"Sentari's Answer": {
+"tier": "T3",
+"req": true
+},
+"Sibyl's Lament": {
+"tier": "T3",
+"req": true
+},
+"Siegebreaker": {
+"tier": "T3",
+"req": true
+},
+"Sin Trek": {
+"tier": "T3",
+"req": true
+},
+"Singularity": {
+"tier": "T3",
+"req": true
+},
+"Sire of Shards": {
+"tier": "T3",
+"req": true
+},
+"Snakepit": {
+"tier": "T3",
+"req": true
+},
+"Soul Strike": {
+"tier": "T3",
+"req": true
+},
+"Soul Tether": {
+"tier": "T3",
+"req": true
+},
+"Soulthirst": {
+"tier": "T3",
+"req": true
+},
+"Stormfire": {
+"tier": "T3",
+"req": true
+},
+"Taryn's Shiver": {
+"tier": "T3",
+"req": true
+},
+"Tear of Purity": {
+"tier": "T3",
+"req": true
+},
+"The Aylardex": {
+"tier": "T3",
+"req": true
+},
+"The Baron": {
+"tier": "T3",
+"req": true
+},
+"The Beast Fur Shawl": {
+"tier": "T3",
+"req": true
+},
+"The Blood Dance": {
+"tier": "T3",
+"req": true
+},
+"The Bringer of Rain": {
+"tier": "T3",
+"req": true
+},
+"The Coming Calamity": {
+"tier": "T3",
+"req": true
+},
+"The Consuming Dark": {
+"tier": "T3",
+"req": true
+},
+"The Coward's Trial": {
+"tier": "T3",
+"req": true
+},
+"The Druggery": {
+"tier": "T3",
+"req": true
+},
+"The Goddess Bound": {
+"tier": "T3",
+"req": true
+},
+"The Hungry Loop": {
+"tier": "T3",
+"req": true
+},
+"The Jinxed Juju": {
+"tier": "T3",
+"req": true
+},
+"The Putrid Cloister": {
+"tier": "T3",
+"req": true
+},
+"The Scourge": {
+"tier": "T3",
+"req": true
+},
+"The Searing Touch": {
+"tier": "T3",
+"req": true
+},
+"The Supreme Truth": {
+"tier": "T3",
+"req": true
+},
+"The Tempestuous Steel": {
+"tier": "T3",
+"req": true
+},
+"The Twilight Temple": {
+"tier": "T3",
+"req": true
+},
+"The Warden's Brand": {
+"tier": "T3",
+"req": true
+},
+"The Whispering Ice": {
+"tier": "T3",
+"req": true
+},
+"The Wise Oak": {
+"tier": "T3",
+"req": true
+},
+"The Writhing Jar": {
+"tier": "T3",
+"req": true
+},
+"Thief's Torment": {
+"tier": "T3",
+"req": true
+},
+"Thunderfist": {
+"tier": "T3",
+"req": true
+},
+"Tinkerskin": {
+"tier": "T3",
+"req": true
+},
+"Titucius' Span": {
+"tier": "T3",
+"req": true
+},
+"Touch of Anguish": {
+"tier": "T3",
+"req": true
+},
+"Tremor Rod": {
+"tier": "T3",
+"req": true
+},
+"Valyrium": {
+"tier": "T3",
+"req": true
+},
+"Victario's Influence": {
+"tier": "T3",
+"req": true
+},
+"Vis Mortis": {
+"tier": "T3",
+"req": true
+},
+"Vixen's Entrapment": {
+"tier": "T3",
+"req": true
+},
+"Voidbringer": {
+"tier": "T3",
+"req": true
+},
+"Voll's Vision": {
+"tier": "T3",
+"req": true
+},
+"Vulconus": {
+"tier": "T3",
+"req": true
+},
+"Warped Timepiece": {
+"tier": "T3",
+"req": true
+},
+"Windscream": {
+"tier": "T3",
+"req": true
+},
+"Witchfire Brew": {
+"tier": "T3",
+"req": true
+},
+"Worldcarver": {
+"tier": "T3",
+"req": true
+},
+"Zeel's Amplifier": {
+"tier": "T3",
+"req": true
+},
+"Al Dhih": {
+"tier": "T3-no-req",
+"req": false
+},
+"Aukuna's Will": {
+"tier": "T3-no-req",
+"req": false
+},
+"Berek's Grip": {
+"tier": "T3-no-req",
+"req": false
+},
+"Blightwell": {
+"tier": "T3-no-req",
+"req": false
+},
+"Blood of the Karui": {
+"tier": "T3-no-req",
+"req": false
+},
+"Brutus' Lead Sprinkler": {
+"tier": "T3-no-req",
+"req": false
+},
+"Crown of the Pale King": {
+"tier": "T3-no-req",
+"req": false
+},
+"Emperor's Vigilance": {
+"tier": "T3-no-req",
+"req": false
+},
+"Flesh and Spirit": {
+"tier": "T3-no-req",
+"req": false
+},
+"Gifts from Above": {
+"tier": "T3-no-req",
+"req": false
+},
+"Jorrhast's Blacksteel": {
+"tier": "T3-no-req",
+"req": false
+},
+"Kaom's Primacy": {
+"tier": "T3-no-req",
+"req": false
+},
+"Lavianga's Spirit": {
+"tier": "T3-no-req",
+"req": false
+},
+"Lioneye's Paws": {
+"tier": "T3-no-req",
+"req": false
+},
+"Mark of Submission": {
+"tier": "T3-no-req",
+"req": false
+},
+"Mercenary's Lot": {
+"tier": "T3-no-req",
+"req": false
+},
+"Rigwald's Crest": {
+"tier": "T3-no-req",
+"req": false
+},
+"Rotting Legion": {
+"tier": "T3-no-req",
+"req": false
+},
+"Scold's Bridle": {
+"tier": "T3-no-req",
+"req": false
+},
+"Shadows and Dust": {
+"tier": "T3-no-req",
+"req": false
+},
+"Tasalio's Sign": {
+"tier": "T3-no-req",
+"req": false
+},
+"The Highwayman": {
+"tier": "T3-no-req",
+"req": false
+},
+"The Rat Cage": {
+"tier": "T3-no-req",
+"req": false
+},
+"The Sorrow of the Divine": {
+"tier": "T3-no-req",
+"req": false
+},
+"Victario's Acuity": {
+"tier": "T3-no-req",
+"req": false
+},
+"Voideye": {
+"tier": "T3-no-req",
+"req": false
+},
+"Voll's Protector": {
+"tier": "T3-no-req",
+"req": false
+},
+"Wreath of Phrecia": {
+"tier": "T3-no-req",
+"req": false
+},
+"Advancing Fortress": {
+"tier": "T4",
+"req": true
+},
+"Ahn's Contempt": {
+"tier": "T4",
+"req": true
+},
+"Ahn's Heritage": {
+"tier": "T4",
+"req": true
+},
+"Alberon's Warpath": {
+"tier": "T4",
+"req": true
+},
+"Asphyxia's Wrath": {
+"tier": "T4",
+"req": true
+},
+"Atziri's Mirror": {
+"tier": "T4",
+"req": true
+},
+"Belt of the Deceiver": {
+"tier": "T4",
+"req": true
+},
+"Bloodgrip": {
+"tier": "T4",
+"req": true
+},
+"Bronn's Lithe": {
+"tier": "T4",
+"req": true
+},
+"Caer Blaidd, Wolfpack's Den": {
+"tier": "T4",
+"req": true
+},
+"Callinellus Malleus": {
+"tier": "T4",
+"req": true
+},
+"Cane of Unravelling": {
+"tier": "T4",
+"req": true
+},
+"Chernobog's Pillar": {
+"tier": "T4",
+"req": true
+},
+"Chober Chaber": {
+"tier": "T4",
+"req": true
+},
+"Clayshaper": {
+"tier": "T4",
+"req": true
+},
+"Crest of Perandus": {
+"tier": "T4",
+"req": true
+},
+"Crown of Thorns": {
+"tier": "T4",
+"req": true
+},
+"Curtain Call": {
+"tier": "T4",
+"req": true
+},
+"Cybil's Paw": {
+"tier": "T4",
+"req": true
+},
+"Darkray Vectors": {
+"tier": "T4",
+"req": true
+},
+"Death and Taxes": {
+"tier": "T4",
+"req": true
+},
+"Debeon's Dirge": {
+"tier": "T4",
+"req": true
+},
+"Dendrobate": {
+"tier": "T4",
+"req": true
+},
+"Dialla's Malefaction": {
+"tier": "T4",
+"req": true
+},
+"Doedre's Elixir": {
+"tier": "T4",
+"req": true
+},
+"Doedre's Scorn": {
+"tier": "T4",
+"req": true
+},
+"Dyadus": {
+"tier": "T4",
+"req": true
+},
+"Dying Breath": {
+"tier": "T4",
+"req": true
+},
+"Earendel's Embrace": {
+"tier": "T4",
+"req": true
+},
+"Eclipse Solaris": {
+"tier": "T4",
+"req": true
+},
+"Ephemeral Edge": {
+"tier": "T4",
+"req": true
+},
+"Extractor Mentis": {
+"tier": "T4",
+"req": true
+},
+"Eye of Malice": {
+"tier": "T4",
+"req": true
+},
+"Facebreaker": {
+"tier": "T4",
+"req": true
+},
+"Femurs of the Saints": {
+"tier": "T4",
+"req": true
+},
+"Fidelitas' Spike": {
+"tier": "T4",
+"req": true
+},
+"Forbidden Taste": {
+"tier": "T4",
+"req": true
+},
+"Frostbreath": {
+"tier": "T4",
+"req": true
+},
+"Gang's Momentum": {
+"tier": "T4",
+"req": true
+},
+"Goblinedge": {
+"tier": "T4",
+"req": true
+},
+"Goldrim": {
+"tier": "T4",
+"req": true
+},
+"Hall of Grandmasters": {
+"tier": "T4",
+"req": true
+},
+"Hallowed Ground": {
+"tier": "T4",
+"req": true
+},
+"Heartbound Loop": {
+"tier": "T4",
+"req": true
+},
+"Heartbreaker": {
+"tier": "T4",
+"req": true
+},
+"Hrimnor's Resolve": {
+"tier": "T4",
+"req": true
+},
+"Immortal Flesh": {
+"tier": "T4",
+"req": true
+},
+"Infractem": {
+"tier": "T4",
+"req": true
+},
+"Innsbury Edge": {
+"tier": "T4",
+"req": true
+},
+"Iron Commander": {
+"tier": "T4",
+"req": true
+},
+"Jaws of Agony": {
+"tier": "T4",
+"req": true
+},
+"Kalisa's Grace": {
+"tier": "T4",
+"req": true
+},
+"Kikazaru": {
+"tier": "T4",
+"req": true
+},
+"Kondo's Pride": {
+"tier": "T4",
+"req": true
+},
+"Kongming's Stratagem": {
+"tier": "T4",
+"req": true
+},
+"Leer Cast": {
+"tier": "T4",
+"req": true
+},
+"Lochtonial Caress": {
+"tier": "T4",
+"req": true
+},
+"Lori's Lantern": {
+"tier": "T4",
+"req": true
+},
+"Malachai's Artifice": {
+"tier": "T4",
+"req": true
+},
+"Malachai's Simula": {
+"tier": "T4",
+"req": true
+},
+"Maligaro's Lens": {
+"tier": "T4",
+"req": true
+},
+"Mao Kun": {
+"tier": "T4",
+"req": true
+},
+"Mark of the Doubting Knight": {
+"tier": "T4",
+"req": true
+},
+"Mark of the Red Covenant": {
+"tier": "T4",
+"req": true
+},
+"Matua Tupuna": {
+"tier": "T4",
+"req": true
+},
+"Meginord's Girdle": {
+"tier": "T4",
+"req": true
+},
+"Meginord's Vise": {
+"tier": "T4",
+"req": true
+},
+"Mightflay": {
+"tier": "T4",
+"req": true
+},
+"Mokou's Embrace": {
+"tier": "T4",
+"req": true
+},
+"Mon'tregul's Grasp": {
+"tier": "T4",
+"req": true
+},
+"Mortem Morsu": {
+"tier": "T4",
+"req": true
+},
+"Nuro's Harp": {
+"tier": "T4",
+"req": true
+},
+"Nycta's Lantern": {
+"tier": "T4",
+"req": true
+},
+"Obscurantis": {
+"tier": "T4",
+"req": true
+},
+"Ornament of the East": {
+"tier": "T4",
+"req": true
+},
+"Oro's Sacrifice": {
+"tier": "T4",
+"req": true
+},
+"Painseeker": {
+"tier": "T4",
+"req": true
+},
+"Pillar of the Caged God": {
+"tier": "T4",
+"req": true
+},
+"Poorjoy's Asylum": {
+"tier": "T4",
+"req": true
+},
+"Praxis": {
+"tier": "T4",
+"req": true
+},
+"Prismweave": {
+"tier": "T4",
+"req": true
+},
+"Quecholli": {
+"tier": "T4",
+"req": true
+},
+"Quill Rain": {
+"tier": "T4",
+"req": true
+},
+"Ralakesh's Impatience": {
+"tier": "T4",
+"req": true
+},
+"Realmshaper": {
+"tier": "T4",
+"req": true
+},
+"Reaper's Pursuit": {
+"tier": "T4",
+"req": true
+},
+"Retaliation Charm": {
+"tier": "T4",
+"req": true
+},
+"Rime Gaze": {
+"tier": "T4",
+"req": true
+},
+"Rise of the Phoenix": {
+"tier": "T4",
+"req": true
+},
+"Rotgut": {
+"tier": "T4",
+"req": true
+},
+"Sadima's Touch": {
+"tier": "T4",
+"req": true
+},
+"Scaeva": {
+"tier": "T4",
+"req": true
+},
+"Scorpion's Call": {
+"tier": "T4",
+"req": true
+},
+"Shackles of the Wretched": {
+"tier": "T4",
+"req": true
+},
+"Shaper's Seed": {
+"tier": "T4",
+"req": true
+},
+"Sidhebreath": {
+"tier": "T4",
+"req": true
+},
+"Sinvicta's Mettle": {
+"tier": "T4",
+"req": true
+},
+"Skirmish": {
+"tier": "T4",
+"req": true
+},
+"Slivertongue": {
+"tier": "T4",
+"req": true
+},
+"Snakebite": {
+"tier": "T4",
+"req": true
+},
+"Solaris Lorica": {
+"tier": "T4",
+"req": true
+},
+"Soul Mantle": {
+"tier": "T4",
+"req": true
+},
+"Southbound": {
+"tier": "T4",
+"req": true
+},
+"Speaker's Wreath": {
+"tier": "T4",
+"req": true
+},
+"Starkonja's Head": {
+"tier": "T4",
+"req": true
+},
+"Stone of Lazhwar": {
+"tier": "T4",
+"req": true
+},
+"Sunblast": {
+"tier": "T4",
+"req": true
+},
+"Sundance": {
+"tier": "T4",
+"req": true
+},
+"Surgebinders": {
+"tier": "T4",
+"req": true
+},
+"Tabula Rasa": {
+"tier": "T4",
+"req": true
+},
+"Terminus Est": {
+"tier": "T4",
+"req": true
+},
+"The Anvil": {
+"tier": "T4",
+"req": true
+},
+"The Black Cane": {
+"tier": "T4",
+"req": true
+},
+"The Blood Thorn": {
+"tier": "T4",
+"req": true
+},
+"The Covenant": {
+"tier": "T4",
+"req": true
+},
+"The Dancing Dervish": {
+"tier": "T4",
+"req": true
+},
+"The Embalmer": {
+"tier": "T4",
+"req": true
+},
+"The Eternal Apple": {
+"tier": "T4",
+"req": true
+},
+"The Magnate": {
+"tier": "T4",
+"req": true
+},
+"The Overflowing Chalice": {
+"tier": "T4",
+"req": true
+},
+"The Restless Ward": {
+"tier": "T4",
+"req": true
+},
+"The Stormheart": {
+"tier": "T4",
+"req": true
+},
+"The Wasp Nest": {
+"tier": "T4",
+"req": true
+},
+"Timeclasp": {
+"tier": "T4",
+"req": true
+},
+"Torchoak Step": {
+"tier": "T4",
+"req": true
+},
+"Triad Grip": {
+"tier": "T4",
+"req": true
+},
+"Veil of the Night": {
+"tier": "T4",
+"req": true
+},
+"Veruso's Battering Rams": {
+"tier": "T4",
+"req": true
+},
+"Victario's Charity": {
+"tier": "T4",
+"req": true
+},
+"Wheel of the Stormsail": {
+"tier": "T4",
+"req": true
+},
+"White Wind": {
+"tier": "T4",
+"req": true
+},
+"Willowgift": {
+"tier": "T4",
+"req": true
+},
+"Wings of Entropy": {
+"tier": "T4",
+"req": true
+},
+"Winterheart": {
+"tier": "T4",
+"req": true
+},
+"Wyrmsign": {
+"tier": "T4",
+"req": true
+},
+"Inspired Learning": {
+"tier": "Jewel-T0",
+"req": false
+},
+"Unending Hunger": {
+"tier": "Jewel-T0",
+"req": false
+},
+"Unnatural Instinct": {
+"tier": "Jewel-T0",
+"req": false
+},
+"Clear Mind": {
+"tier": "Jewel-T1",
+"req": true
+},
+"Energy From Within": {
+"tier": "Jewel-T1",
+"req": true
+},
+"Fortress Covenant": {
+"tier": "Jewel-T1",
+"req": true
+},
+"Grand Spectrum": {
+"tier": "Jewel-T1",
+"req": true
+},
+"Healthy Mind": {
+"tier": "Jewel-T1",
+"req": true
+},
+"Intuitive Leap": {
+"tier": "Jewel-T1",
+"req": true
+},
+"Lioneye's Fall": {
+"tier": "Jewel-T1",
+"req": true
+},
+"Might of the Meek": {
+"tier": "Jewel-T1",
+"req": true
+},
+"Primordial Might": {
+"tier": "Jewel-T1",
+"req": true
+},
+"Pure Talent": {
+"tier": "Jewel-T1",
+"req": true
+},
+"Quickening Covenant": {
+"tier": "Jewel-T1",
+"req": true
+},
+"To Dust": {
+"tier": "Jewel-T1",
+"req": true
+},
+"Anatomical Knowledge": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Brute Force Solution": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Careful Planning": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Cold Steel": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Dead Reckoning": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Divide and Conquer": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Efficient Training": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Eldritch Knowledge": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Fertile Mind": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Fireborn": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Fluid Motion": {
+"tier": "Jewel-T2",
+"req": true
+},
+"From Dust": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Hair Trigger": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Hidden Potential": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Hotheaded": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Inertia": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Mantra of Flames": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Martial Artistry": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Might in All Forms": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Primordial Eminence": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Primordial Harmony": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Pugilist": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Rain of Splinters": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Reckless Defence": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Soul's Wick": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Spire of Stone": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Spirit Guards": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Spirited Response": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Static Electricity": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Steel Spirit": {
+"tier": "Jewel-T2",
+"req": true
+},
+"The Golden Rule": {
+"tier": "Jewel-T2",
+"req": true
+},
+"The Vigil": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Unstable Payload": {
+"tier": "Jewel-T2",
+"req": true
+},
+"Winter's Bounty": {
+"tier": "Jewel-T2",
+"req": true
+}
+}
+}

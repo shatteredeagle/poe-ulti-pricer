@@ -29,24 +29,10 @@
     <details class="opts">
       <summary>Options</summary>
       <div class="optgrid">
-        <fieldset><legend>Include</legend>
-          <label><input type="checkbox" class="cat" value="c" checked> Currency</label>
-          <label><input type="checkbox" class="cat" value="d" checked> Div cards</label>
-          <label class="rewonly"><input type="checkbox" class="cat" value="u" checked> Uniques</label>
-          <label class="rewonly"><input type="checkbox" class="cat" value="f"> Fragments</label>
-          <label class="rewonly"><input type="checkbox" class="cat" value="e"> Essences</label>
-          <label class="rewonly"><input type="checkbox" class="cat" value="o"> Other</label>
-        </fieldset>
-        <label class="saconly">Max sacrifice count
-          <input id="maxcount" type="number" min="2" max="99" value="20">
-        </label>
-        <label class="saconly">Ignore sacrifices pricier than (chaos each)
-          <input id="maxunit" type="number" min="0" step="any" value="20">
-        </label>
+        <label class="wide rewonly"><input type="checkbox" id="poolonly" checked> Only uniques in the datamined Ultimatum pool (3.14 list; newer uniques may be missing)</label>
         <label class="saconly">Value is
           <select id="mode"><option value="profit">profit (what doubling adds)</option><option value="return">total returned (2x)</option></select>
         </label>
-        <label class="wide rewonly"><input type="checkbox" id="generic" checked> Only generic-drop rewards (Ultimatums cannot roll boss- or area-specific items)</label>
         <label class="wide"><input type="checkbox" id="seenonly"> Only names I have pasted below (smaller regex)</label>
       </div>
     </details>

@@ -4,8 +4,8 @@ const q = (r) => `"${r}"` // spaces need quotes in the stash search
 const $ = (s) => document.querySelector(s)
 const state = { kind: 'reward', data: null, seen: new Set(JSON.parse(localStorage.getItem('seen') ?? '[]')) }
 const HINT = {
-  reward: 'Matches Ultimatums whose reward is a unique or divination card worth more than your number. Ignores what you sacrificed.',
-  sacrifice: 'For "Doubles sacrificed ..." Ultimatums (currency and divination cards only): the sacrifice (price x count) is what doubling adds. Matches those where that beats your number.',
+  reward: 'Matches Ultimatums that reward a specific unique worth more than your number (sacrifice a unique, get a better one). Ignores what you sacrificed.',
+  sacrifice: '"Doubles sacrificed ..." Ultimatums. Cards use a half stack, so each card has one fixed value; currency counts vary up to a full stack. Matches those where doubling adds more than your number.',
 }
 const fmt = (n) => (n >= 100 ? Math.round(n) : n.toFixed(1))
 
@@ -28,19 +28,13 @@ function render() {
   document.querySelectorAll('.rewonly').forEach((e) => (e.style.display = state.kind === 'reward' ? '' : 'none'))
   document.querySelectorAll('.saconly').forEach((e) => (e.style.display = state.kind === 'sacrifice' ? '' : 'none'))
   $('#kindhint').textContent = HINT[state.kind]
-  let cats = new Set([...document.querySelectorAll('.cat:checked')].map((e) => e.value))
-  // Doubling only ever applies to currency and divination cards, never uniques.
-  if (state.kind === 'sacrifice') cats = new Set([...cats].filter((c) => c === 'c' || c === 'd'))
-  let items = d.items
-  if ($('#seenonly').checked) items = items.filter((r) => state.seen.has(r[0].toLowerCase()))
-  const res = generate(items, {
+  const seen = $('#seenonly').checked ? state.seen : null
+  const res = generate(d.items, {
     kind: state.kind,
     minChaos: minChaos(),
-    cats,
     mode: $('#mode').value,
-    maxCount: +$('#maxcount').value || 20,
-    genericRewards: $('#generic').checked,
-    maxUnit: state.kind === 'sacrifice' ? +$('#maxunit').value || Infinity : Infinity,
+    poolOnly: $('#poolonly').checked,
+    seen,
   })
   state.res = res
   const out = $('#out')
@@ -60,7 +54,7 @@ function render() {
     el.className = 'page'
     el.innerHTML = `<div class="pagehead"><span>Page ${i + 1} of ${res.pages.length} · ${p.rows.length} names · ${q(p.regex).length}/${MAX_LEN + 2}</span><button class="copy">Copy</button></div><code class="regex"></code><div class="names"></div>`
     el.querySelector('code').textContent = q(p.regex)
-    el.querySelector('.names').textContent = p.rows.slice(0, 12).map((r) => (state.kind === 'sacrifice' && r.k > 1 ? `${r.name} x${r.k}+` : r.name)).join(', ') + (p.rows.length > 12 ? ` +${p.rows.length - 12} more` : '')
+    el.querySelector('.names').textContent = p.rows.slice(0, 12).map((r) => (state.kind !== 'sacrifice' ? r.name : r.count ? `${r.name} x${r.count}` : r.k > 1 ? `${r.name} x${r.k}+` : r.name)).join(', ') + (p.rows.length > 12 ? ` +${p.rows.length - 12} more` : '')
     const copy = async () => {
       await navigator.clipboard.writeText(q(p.regex))
       const b = el.querySelector('button')
@@ -117,6 +111,6 @@ document.querySelectorAll('.tab').forEach((t) => (t.onclick = () => {
   state.kind = t.dataset.kind
   render()
 }))
-for (const sel of ['#min', '#maxcount', '#maxunit', '#mode', '#seenonly', '#generic', '.cat', 'input[name=unit]']) document.querySelectorAll(sel).forEach((e) => e.addEventListener('input', render))
+for (const sel of ['#min', '#mode', '#seenonly', '#poolonly', 'input[name=unit]']) document.querySelectorAll(sel).forEach((e) => e.addEventListener('input', render))
 $('#paste').addEventListener('input', check)
 load()

@@ -55,6 +55,37 @@ def is_restricted(k):
     return k in RESTRICTED or k in EXTRA or k.startswith("replica ")  # replicas are Grand Heist only
 
 
+def stack_sizes():
+    """Stack size per currency / divination card from the wiki (needed for the doubling rules)."""
+    out, offset = {}, 0
+    while True:
+        q = urllib.parse.urlencode({"action": "cargoquery", "format": "json", "tables": "items,stackables",
+                                    "join_on": "items._pageID=stackables._pageID", "fields": "items.name,stackables.stack_size",
+                                    "where": "items.class IN ('Currency Item','Divination Card','Stackable Currency')", "limit": 500, "offset": offset})
+        resp = json.load(urllib.request.urlopen(urllib.request.Request("https://www.poewiki.net/w/api.php?" + q, headers=UA), timeout=60))
+        if "error" in resp:
+            raise RuntimeError(resp["error"].get("info", "wiki error"))
+        for r in resp["cargoquery"]:
+            t = r["title"]
+            if t.get("stack size"):
+                out[html.unescape(t["name"]).lower()] = int(t["stack size"])
+        if len(resp["cargoquery"]) < 500:
+            return out
+        offset += 500
+        time.sleep(1)
+
+
+try:
+    STACK = stack_sizes()
+except Exception as e:
+    print("stack-size lookup failed:", e, file=sys.stderr)
+    STACK = {}
+try:
+    POOL = json.load(open("pool-uniques.json", encoding="utf8"))["uniques"]
+except FileNotFoundError:
+    POOL = {}
+POOL_LC = {k.lower(): v for k, v in POOL.items()}
+
 best = {}  # lowercase name -> (chaos, name, cat); keep the cheapest listing (baseline variant)
 divine = 0.0
 for ov in d.get("currencyOverviews", []) + d.get("itemOverviews", []):
@@ -70,9 +101,9 @@ for ov in d.get("currencyOverviews", []) + d.get("itemOverviews", []):
             divine = chaos
         k = name.lower()
         if k not in best or chaos < best[k][0]:
-            best[k] = (chaos, name, cat, 1 if is_restricted(k) else 0)
-best.setdefault("chaos orb", (1.0, "Chaos Orb", "c", 0))
-items = sorted(([n, round(c, 3), cat, r] for c, n, cat, r in best.values()), key=lambda r: -r[1])
+            best[k] = (chaos, name, cat, 1 if is_restricted(k) else 0, STACK.get(k, 0), 1 if k in POOL_LC else 0)
+best.setdefault("chaos orb", (1.0, "Chaos Orb", "c", 0, STACK.get("chaos orb", 20), 0))
+items = sorted(([n, round(c, 3), cat, r, stack, pool] for c, n, cat, r, stack, pool in best.values()), key=lambda r: -r[1])
 out = {"league": league, "updated": int(time.time()), "divine": divine, "items": items}
 json.dump(out, open("prices.json", "w"), separators=(",", ":"))
-print("league", league, "divine", divine, "items", len(items), "flagged drop-restricted:", sum(r[3] for r in items))
+print("league", league, "divine", divine, "items", len(items), "flagged drop-restricted:", sum(r[3] for r in items), "with stack size:", sum(1 for r in items if r[4]), "in unique pool:", sum(r[5] for r in items))
